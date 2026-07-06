@@ -1,0 +1,21 @@
+========================================================================
+               ENTERPRISE DATA QUALITY ASSESSMENT REPORT               
+========================================================================
+Execution Target File : raw_sales_data.csv
+Timestamp Profile      : 2026-07-06 19:24:16
+Total Structural Rows  : 1242
+Exact Duplicate Items  : 42
+------------------------------------------------------------------------
+Missing Value Feature Distribution:
+ -> Field [Transaction_ID    ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Customer_ID       ]:   47 Nulls detected | Integrity Ratio: 96.22%
+ -> Field [Customer_Segment  ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Customer_DOB      ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Order_Date        ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Region            ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Product_Category  ]:   56 Nulls detected | Integrity Ratio: 95.49%
+ -> Field [Unit_Price        ]:   73 Nulls detected | Integrity Ratio: 94.12%
+ -> Field [Quantity_Ordered  ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Discount_Rate     ]:   37 Nulls detected | Integrity Ratio: 97.02%
+ -> Field [Shipping_Cost     ]:    0 Nulls detected | Integrity Ratio: 100.0%
+ -> Field [Payment_Mode      ]:  198 Nulls detected | Integrity Ratio: 84.06%

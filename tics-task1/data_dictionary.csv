@@ -1,0 +1,13 @@
+Variable Name,Data Type,Non-Null Count,Null Value Count,Null Percentage (%),Business Context Matrix
+Transaction_ID,object,1242,0,0.0,Unique identifier for each sales transaction line item.
+Customer_ID,object,1195,47,3.78,Unique alpha-numeric tracking key assigned to customers.
+Customer_Segment,object,1242,0,0.0,Market classification of the operating client archetype.
+Customer_DOB,object,1242,0,0.0,Date of Birth of the customer for demographic extraction.
+Order_Date,object,1242,0,0.0,The calendar timeline timestamp when final booking occurred.
+Region,object,1242,0,0.0,Geographical territory division of customer base operations.
+Product_Category,object,1186,56,4.51,Core inventory categorization classification tag.
+Unit_Price,float64,1169,73,5.88,The list price charged per single ordered asset item.
+Quantity_Ordered,int64,1242,0,0.0,Total volume units purchased inside individual order matrix.
+Discount_Rate,float64,1205,37,2.98,Percentage deduction coefficient applied to raw transactional value.
+Shipping_Cost,float64,1242,0,0.0,Logistic freight delivery distribution pricing matrix.
+Payment_Mode,object,1044,198,15.94,Transactional clearing interface selection used by customer.
